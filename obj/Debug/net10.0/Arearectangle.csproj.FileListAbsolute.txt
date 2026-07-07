@@ -1,0 +1,14 @@
+C:\Users\hopbq\Documents\Arearectangle\bin\Debug\net10.0\Arearectangle.exe
+C:\Users\hopbq\Documents\Arearectangle\bin\Debug\net10.0\Arearectangle.deps.json
+C:\Users\hopbq\Documents\Arearectangle\bin\Debug\net10.0\Arearectangle.runtimeconfig.json
+C:\Users\hopbq\Documents\Arearectangle\bin\Debug\net10.0\Arearectangle.dll
+C:\Users\hopbq\Documents\Arearectangle\bin\Debug\net10.0\Arearectangle.pdb
+C:\Users\hopbq\Documents\Arearectangle\obj\Debug\net10.0\Arearectangle.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hopbq\Documents\Arearectangle\obj\Debug\net10.0\Arearectangle.AssemblyInfoInputs.cache
+C:\Users\hopbq\Documents\Arearectangle\obj\Debug\net10.0\Arearectangle.AssemblyInfo.cs
+C:\Users\hopbq\Documents\Arearectangle\obj\Debug\net10.0\Arearectangle.csproj.CoreCompileInputs.cache
+C:\Users\hopbq\Documents\Arearectangle\obj\Debug\net10.0\Arearectangle.dll
+C:\Users\hopbq\Documents\Arearectangle\obj\Debug\net10.0\refint\Arearectangle.dll
+C:\Users\hopbq\Documents\Arearectangle\obj\Debug\net10.0\Arearectangle.pdb
+C:\Users\hopbq\Documents\Arearectangle\obj\Debug\net10.0\Arearectangle.genruntimeconfig.cache
+C:\Users\hopbq\Documents\Arearectangle\obj\Debug\net10.0\ref\Arearectangle.dll
